@@ -1,0 +1,5 @@
+c:\Users\viraj\Documents\SnippingToolX\publish\MultiSnip.exe
+c:\Users\viraj\Documents\SnippingToolX\publish\MultiSnip.dll
+c:\Users\viraj\Documents\SnippingToolX\publish\MultiSnip.deps.json
+c:\Users\viraj\Documents\SnippingToolX\publish\MultiSnip.runtimeconfig.json
+c:\Users\viraj\Documents\SnippingToolX\publish\MultiSnip.pdb
