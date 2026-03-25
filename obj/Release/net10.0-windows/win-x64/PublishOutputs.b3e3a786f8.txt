@@ -1,0 +1,7 @@
+c:\Users\viraj\Documents\SnippingToolX\MultiSnip.pdb
+c:\Users\viraj\Documents\SnippingToolX\D3DCompiler_47_cor3.dll
+c:\Users\viraj\Documents\SnippingToolX\PenImc_cor3.dll
+c:\Users\viraj\Documents\SnippingToolX\PresentationNative_cor3.dll
+c:\Users\viraj\Documents\SnippingToolX\vcruntime140_cor3.dll
+c:\Users\viraj\Documents\SnippingToolX\wpfgfx_cor3.dll
+c:\Users\viraj\Documents\SnippingToolX\MultiSnip.exe
