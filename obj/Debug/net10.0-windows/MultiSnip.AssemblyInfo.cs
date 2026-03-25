@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MultiSnip")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+592f4cde46d68cba416aac5e3ff842a6fa629225")]
 [assembly: System.Reflection.AssemblyProductAttribute("MultiSnip")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MultiSnip")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

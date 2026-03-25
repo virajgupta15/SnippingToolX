@@ -486,3 +486,7 @@ C:\Users\viraj\Documents\SnippingToolX\bin\Release\net10.0-windows\win-x64\zh-Ha
 C:\Users\viraj\Documents\SnippingToolX\bin\Release\net10.0-windows\win-x64\zh-Hant\WindowsFormsIntegration.resources.dll
 C:\Users\viraj\Documents\SnippingToolX\obj\Release\net10.0-windows\win-x64\MultiSnip.sourcelink.json
 C:\Users\viraj\Documents\SnippingToolX\obj\Release\net10.0-windows\win-x64\MultiSnip.csproj.Up2Date
+C:\Users\viraj\Documents\SnippingToolX\obj\Release\net10.0-windows\win-x64\OverlayWindow.baml
+C:\Users\viraj\Documents\SnippingToolX\obj\Release\net10.0-windows\win-x64\SnipStatusWindow.baml
+C:\Users\viraj\Documents\SnippingToolX\obj\Release\net10.0-windows\win-x64\OverlayWindow.g.cs
+C:\Users\viraj\Documents\SnippingToolX\obj\Release\net10.0-windows\win-x64\SnipStatusWindow.g.cs
